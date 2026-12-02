@@ -1,0 +1,43 @@
+STUDENT MANAGEMENT SYSTEM USING A STACK
+
+1. Project Description
+
+The Student Management System is a menu-driven console application developed using Python. It manages student records using the Stack data structure and follows the Last-In-First-Out (LIFO) principle.
+Each student record contains Roll Number, Name, Age, Course/Branch and CGPA.
+
+2. Implementation
+
+The project uses an array-based stack implementation using a Python list. A maximum capacity of 50 students is supported. The stack is implemented manually without using Python's built-in Stack or Deque classes.
+The program uses two stacks:
+
+- Main Stack: Stores student records.
+- History Stack: Stores deleted student records for undo operations.
+
+3. Stack Operations
+
+- Push: Adds a new student record.
+- Pop: Removes the most recently added student.
+- Peek: Displays the topmost student.
+- IsEmpty: Checks whether the stack is empty.
+- IsFull: Checks whether the stack has reached its maximum capacity.
+
+4. Features
+
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+
+The application also validates duplicate roll numbers, CGPA values, menu choices and invalid inputs.
+
+5. Why Use a Stack for Undo?
+
+A stack follows the Last-In-First-Out principle. When a student is deleted from the main stack, the deleted record is pushed into the history stack. When the Undo option is selected, the most recently deleted record is popped from the history stack and restored to the main stack.
+A plain array without stack discipline does not naturally provide this last-action-first undo behaviour. A separate history structure and additional logic would be required.
+
+6. Conclusion
+
+This project demonstrates the practical implementation of the Stack data structure in Python. It helps understand push, pop, peek, traversal and undo operations through a simple Student Management System.
